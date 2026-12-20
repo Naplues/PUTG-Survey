@@ -8,8 +8,6 @@
 
 - 中文标题：基于提示词的单元测试生成技术研究综述
 - 英文标题：A Survey on Prompt-Based Unit Test Generation（PUTG）
-- 投稿期刊：软件学报（《Journal of Software》）
-- 当前状态：修改稿（2026-12）
 
 ## 附件清单
 
